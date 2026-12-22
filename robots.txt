@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voronina-partners.github.io/sitemap.xml
